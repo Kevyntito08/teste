@@ -1,0 +1,7 @@
+pergunta = input("qual é melhor filme do shrek? ")
+if pergunta == "shrek 1" or "shrek 2":
+      print ("certa resposta! ")
+ elif pergunta == "shrek 3" or "shrek 4":
+      print("resposta errada :/")
+else:
+  printe("resposta invalida")
